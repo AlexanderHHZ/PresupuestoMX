@@ -1,0 +1,113 @@
+/* Presupuesto Inteligente MX · independent civic identity.
+   Design: maroon, forest green, cream and restrained brass accents. */
+:root{
+  --pim-ink:#243A33;--pim-muted:#687971;--pim-maroon:#842D46;
+  --pim-deep:#591B30;--pim-green:#216B58;--pim-gold:#BD9251;
+  --pim-line:#DDE2DC;--pim-paper:#F6F4EF;--pim-white:#FFFFFF;
+}
+html {scroll-behavior:smooth}
+[data-testid="stAppViewContainer"]{background:var(--pim-paper)}
+[data-testid="stHeader"]{background:rgba(246,244,239,.96);border-top:4px solid var(--pim-maroon)}
+[data-testid="stSidebar"]{background:#fff;border-right:1px solid #E0E3DD}
+[data-testid="stSidebarContent"]{padding-top:.2rem}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.75rem}
+.block-container{max-width:1420px;padding:2rem 2.55rem 3.6rem}
+[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"]{gap:5px}
+[data-testid="stSidebar"] [data-testid="stRadio"] label{
+  padding:9px 10px;border:1px solid transparent;border-radius:8px;margin:0;transition:background .15s;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover{background:#F8F3F1}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked){
+  background:#F6ECEF;border:1px solid #ECDDE2;box-shadow:inset 3px 0 var(--pim-maroon);color:var(--pim-maroon);font-weight:700
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label p{font-size:.88rem}
+[data-testid="stSidebar"] hr{border-color:#E9EBE7;margin:.65rem 0}
+[data-testid="stSidebar"] [data-testid="stLinkButton"] a{width:100%}
+[data-testid="stMetric"]{
+  position:relative;border:1px solid #DBE3DB;border-top:3px solid var(--pim-green);
+  border-radius:12px;background:#fff;padding:1.1rem 1.1rem .95rem;
+  box-shadow:0 4px 13px #30443408;min-height:106px;
+}
+[data-testid="stMetricLabel"]{color:#586E64;font-weight:650}
+[data-testid="stMetricLabel"] p{font-size:.81rem;white-space:normal}
+[data-testid="stMetricValue"]{font-size:clamp(1.18rem,1.95vw,1.95rem);font-weight:740;letter-spacing:-.04em;color:#1B4438}
+[data-testid="stMetricValue"]>div{overflow:visible;white-space:normal;line-height:1.15}
+[data-testid="stVerticalBlockBorderWrapper"]>div{background:#FFFFFF;border-color:#DDE3DB;border-radius:12px}
+[data-testid="stVerticalBlockBorderWrapper"]{border-radius:12px}
+[data-testid="stButton"] button[kind="primary"]{background:var(--pim-maroon);color:#fff;font-weight:720;border-color:var(--pim-maroon)}
+[data-testid="stButton"] button[kind="primary"]:hover{background:var(--pim-deep);border-color:var(--pim-deep)}
+[data-testid="stButton"] button,[data-testid="stDownloadButton"] button,[data-testid="stLinkButton"] a{
+  border-radius:8px;font-weight:650;min-height:2.65rem
+}
+[data-testid="stDataFrame"]{border-radius:10px;overflow:hidden}
+[data-testid="stCaptionContainer"] p{color:#62756B;font-size:.81rem;line-height:1.45}
+[data-testid="stMarkdownContainer"] h2,[data-testid="stMarkdownContainer"] h3{
+  letter-spacing:-.035em;color:#23463A;font-weight:730;line-height:1.2
+}
+[data-testid="stMarkdownContainer"] h2{font-size:1.55rem}
+[data-testid="stMarkdownContainer"] h3{font-size:1.26rem}
+[data-testid="stMarkdownContainer"] h4{letter-spacing:-.02em;color:#28463B}
+.brand{display:flex;align-items:center;gap:11px;margin:8px 0 18px}
+.brandmark{display:grid;place-items:center;width:46px;height:46px;flex-shrink:0;background:var(--pim-maroon);color:#fff;border-radius:9px;box-shadow:0 3px 8px #842D461F}
+.brand strong{color:#502233;display:block;font-size:1.05rem;letter-spacing:-.035em;line-height:1.12}
+.brand small{display:block;color:var(--pim-muted);font-size:.72rem;line-height:1.3;margin-top:5px}
+.brand svg{width:29px;height:29px}
+.side-kicker,.eyebrow{font-size:.68rem;letter-spacing:.17em;text-transform:uppercase;font-weight:800}
+.side-kicker{color:#7A817E;margin:13px 0 2px}
+.sidebar-records{padding:12px 14px;border:1px solid #E2E5DE;border-radius:9px;background:linear-gradient(120deg,#F7F6F0,#F1F5F0);margin:4px 0}
+.sidebar-records strong{font-size:1.4rem;color:#1D5848;letter-spacing:-.045em;display:block}
+.sidebar-records small{font-size:.74rem;color:#62746B}
+.public-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:3px 0 14px;padding-bottom:10px;border-bottom:1px solid #DEDCD3}
+.public-bar-title{font-size:.8rem;letter-spacing:.04em;font-weight:750;color:#344F44;display:flex;align-items:center;gap:9px}
+.public-bar-title:before{content:"";width:22px;height:4px;border-radius:5px;background:linear-gradient(90deg,var(--pim-maroon) 65%,var(--pim-gold) 65%)}
+.public-badge{font-size:.69rem;letter-spacing:.035em;border-radius:4px;padding:5px 10px;border:1px solid #D7E0D7;color:#456851;background:#ECF2EB;font-weight:650}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#591B30,#7B2A43 59%,#8C3B50);border-radius:16px;padding:34px 37px 35px;margin-bottom:20px;box-shadow:0 7px 24px #591B3017;border-bottom:4px solid #C6A15F}
+.hero:before{content:"";position:absolute;border-radius:50%;width:320px;height:320px;border:1px solid #F5D9A533;right:-108px;top:-142px;box-shadow:0 0 0 40px #F8DEB20D,0 0 0 80px #F2D6AC08;z-index:-1}
+.hero-copy{max-width:74%;position:relative;z-index:1}
+.hero .eyebrow{color:#F1D8AA;display:inline-flex;align-items:center;gap:8px}
+.hero .eyebrow:before{content:"";height:7px;width:7px;background:#E3C080;border-radius:99px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,4.2vw,3.35rem);font-weight:600;letter-spacing:-.046em;color:#fff;line-height:1.12;margin:11px 0 12px;padding:0}
+.hero p{font-size:1rem;line-height:1.65;color:#F3E5E7;max-width:715px;margin:0}
+.hero-art{position:absolute;z-index:0;right:23px;bottom:0;width:25%;max-width:280px;min-width:150px;opacity:.8;pointer-events:none}
+.hero-art svg{display:block;width:100%;height:auto}
+.hero-sub{font-size:.7rem;letter-spacing:.08em;color:#F0DCBF;margin-top:18px;font-weight:650}
+.filter-label,.sectionlabel{font-size:.7rem;letter-spacing:.11em;font-weight:780;color:#557165;text-transform:uppercase}
+.filter-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:0 0 2px}
+.filter-heading strong{font-size:1.02rem;letter-spacing:-.025em;color:#294C40}
+.filter-heading small{font-size:.77rem;color:#718278}
+.statnote{padding:13px 16px;background:#EEF4EC;border-left:3px solid var(--pim-green);border-radius:7px;color:#365B48;font-size:.88rem;margin:11px 0;line-height:1.55}
+.risk{margin:10px 0 15px;padding:24px;border:1px solid #D8DFD3;background:linear-gradient(140deg,#FFF,#F4F6EE);border-radius:14px;box-shadow:0 3px 15px #33400009}
+.risknum{font-weight:820;font-size:3.8rem;letter-spacing:-.075em;line-height:1.15;margin:10px 0}
+.riskbar{height:12px;background:#E0E5DA;border-radius:50px;overflow:hidden;margin:10px 0 16px}
+.risk-chip{display:inline-flex;align-items:center;gap:6px;font-size:.83rem;font-weight:760;padding:7px 11px;border-radius:5px}
+.risk-chip.high{background:#F8ECD8;color:#85550E}
+.risk-chip.low{background:#E6F1E7;color:#23604A}
+.risk small{display:block;font-size:.73rem;color:#617368;margin-top:10px}
+.civic-card{border:1px solid #DBE1D8;background:#fff;border-radius:12px;padding:17px 18px;margin-bottom:4px;min-height:143px}
+.civic-card .civic-number{display:inline-grid;place-items:center;background:#F1E6E9;color:#843149;border-radius:6px;width:32px;height:32px;font-size:.8rem;font-weight:800;margin-bottom:11px}
+.civic-card.green .civic-number{background:#E6F0E8;color:#20694F}
+.civic-card strong{font-size:1.1rem;display:block;letter-spacing:-.025em;color:#29463A}
+.civic-card p{font-size:.86rem;color:#5E7065;margin:6px 0 0;line-height:1.55}
+.portal-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.72rem;color:#617167;padding:8px 0;line-height:1.5}
+.portal-footer strong{font-size:.84rem;color:#38564B}
+@media (max-width:1000px){
+  .block-container{padding:1.6rem 1.4rem 3rem}
+  .hero{padding:28px 28px 27px}
+  .hero-copy{max-width:79%}
+  .hero-art{right:12px;opacity:.55;width:22%;min-width:100px}
+}
+@media (max-width:650px){
+  .block-container{padding:1.0rem .9rem 2.5rem}
+  .hero{padding:25px 21px}
+  .hero-copy{max-width:100%}
+  .hero-art{display:none}
+  .hero h1{font-size:2.1rem}
+  .hero p{font-size:.92rem}
+  .risknum{font-size:3rem}
+  .public-bar-title{font-size:.73rem}
+}
+
+/* Clear public-facing labels and on-demand AI call to action. */
+.ai-kicker{display:inline-flex;align-items:center;gap:6px;color:#842D46;background:#F6ECEF;border:1px solid #EBD9DF;padding:6px 11px;border-radius:6px;font-size:.71rem;letter-spacing:.11em;font-weight:800}
+[data-testid="stMetricLabel"] p{font-size:.87rem}
+[data-testid="stRadio"] label p{line-height:1.4}

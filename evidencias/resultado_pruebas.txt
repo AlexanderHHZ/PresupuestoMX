@@ -1,0 +1,27 @@
+PRESUPUESTO INTELIGENTE MX — Evidencia de ejecución
+Fecha: 03/12/2026
+Origen: PEF_avance_gasto.csv
+SHA256: 5ade5dab4b9f35cedbfc383efd03ad1e27ec7d47fc0fd30dbcf39c4ea2bdfadd
+
+Salida del entrenamiento (ejecución real):
+Accuracy: 88.37% | Balanceada: 88.48% | ROC-AUC: 0.953
+Entrenamiento: 96,862 | Prueba: 15,128 | Elegibles: 111,990
+Matriz de confusión: [[7307, 1049], [710, 6062]]
+Modelo y datos optimizados guardados.
+
+Pruebas de la edición de lenguaje claro (03/12/2026):
+test_accesos_ciudadanos ... ok
+test_datos_balance ... ok
+test_groq_mock ... ok
+test_ia_resumen_en_inicio ... ok
+test_interfaz ... ok
+test_modelo_independiente ... ok
+test_sin_fuga_pago ... ok
+Ran 7 tests in 4.251s
+OK
+
+Se verificaron filtros, navegación, resultados del modelo, acceso directo a IA,
+generación de informes con cliente de prueba para ambas audiencias y limpieza
+de la respuesta al cambiar la consulta. No se realizaron llamadas reales a Groq.
+Modelo, datos optimizados y métricas: sin modificaciones.
+Publicación de esta versión: pendiente de actualización del repositorio del usuario.

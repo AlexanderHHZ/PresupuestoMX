@@ -1,0 +1,123 @@
+{
+  "modelo": "HistGradientBoostingClassifier",
+  "version_sklearn": "1.8.0",
+  "umbral_rezago": 0.8,
+  "semilla": 42,
+  "filas_procesadas": 167593,
+  "filas_elegibles": 111990,
+  "filas_excluidas_ml": 55603,
+  "filas_rezago_observado": 47662,
+  "proporcion_rezago": 0.4255915706759532,
+  "n_train": 96862,
+  "n_test": 15128,
+  "entidades_test": [
+    "Colima",
+    "Jalisco",
+    "No Distribuible Geográficamente",
+    "Oaxaca",
+    "Quintana Roo",
+    "Sinaloa",
+    "Sonora"
+  ],
+  "entidades_train": [
+    "Aguascalientes",
+    "Baja California",
+    "Baja California Sur",
+    "Campeche",
+    "Chiapas",
+    "Chihuahua",
+    "Ciudad de México",
+    "Coahuila",
+    "Durango",
+    "En El Extranjero",
+    "Estado de México",
+    "Guanajuato",
+    "Guerrero",
+    "Hidalgo",
+    "Michoacán",
+    "Morelos",
+    "Nayarit",
+    "Nuevo León",
+    "Puebla",
+    "Querétaro",
+    "San Luis Potosí",
+    "Tabasco",
+    "Tamaulipas",
+    "Tlaxcala",
+    "Veracruz",
+    "Yucatán",
+    "Zacatecas"
+  ],
+  "accuracy": 0.883725542041248,
+  "balanced_accuracy": 0.8848089958455352,
+  "roc_auc": 0.9530513211978363,
+  "baseline_accuracy": 0.5523532522474881,
+  "reporte": {
+    "0": {
+      "precision": 0.9114381938380941,
+      "recall": 0.8744614648157013,
+      "f1-score": 0.8925670310877665,
+      "support": 8356.0
+    },
+    "1": {
+      "precision": 0.8524820700323442,
+      "recall": 0.8951565268753692,
+      "f1-score": 0.8732982784700714,
+      "support": 6772.0
+    },
+    "accuracy": 0.883725542041248,
+    "macro avg": {
+      "precision": 0.8819601319352192,
+      "recall": 0.8848089958455352,
+      "f1-score": 0.8829326547789189,
+      "support": 15128.0
+    },
+    "weighted avg": {
+      "precision": 0.8850466767563557,
+      "recall": 0.883725542041248,
+      "f1-score": 0.8839414366452075,
+      "support": 15128.0
+    }
+  },
+  "matriz_confusion": [
+    [
+      7307,
+      1049
+    ],
+    [
+      710,
+      6062
+    ]
+  ],
+  "variables": [
+    "monto_aprobado",
+    "monto_modificado",
+    "monto_aprobado_mensual",
+    "monto_modificado_mensual",
+    "variacion",
+    "cambio_periodo",
+    "desc_ramo",
+    "desc_gpo_funcional",
+    "desc_funcion",
+    "desc_capitulo",
+    "desc_tipogasto",
+    "desc_ff",
+    "entidad_federativa",
+    "id_modalidad",
+    "id_partida_especifica",
+    "id_pp",
+    "id_ur"
+  ],
+  "calidad": {
+    "filas_originales": 167593,
+    "columnas_originales": 38,
+    "nulos_originales": 0,
+    "duplicados_exactos": 0,
+    "ciclos": [
+      2026
+    ],
+    "archivo": "PEF_avance_gasto.csv",
+    "bytes": 110669994,
+    "sha256": "5ade5dab4b9f35cedbfc383efd03ad1e27ec7d47fc0fd30dbcf39c4ea2bdfadd"
+  }
+}

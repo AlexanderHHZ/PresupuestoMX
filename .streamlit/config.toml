@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#842D46"
+backgroundColor = "#F6F4EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#273A34"
+font = "sans serif"
+headingFont = "sans serif"
+borderColor = "#D9DFD9"
+showWidgetBorder = true
+baseRadius = "0.65rem"
+buttonRadius = "0.65rem"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F2ED"
+textColor = "#273A34"
+primaryColor = "#842D46"
+borderColor = "#D9DFD9"
+showWidgetBorder = true
+
+[server]
+maxUploadSize = 200
+headless = true
+
+[browser]
+gatherUsageStats = false
